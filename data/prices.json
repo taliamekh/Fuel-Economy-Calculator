@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-28",
+    "lastUpdated": "2026-11-29",
     "note": "Regional gas-price averages, refreshed daily by scripts/update-prices.mjs (manual or via GitHub Actions). Each entry stores headline prices in the country's native unit ($/gallon US for the US, $/litre everywhere else) plus a recent-history array used for the on-page chart.",
     "sources": {
       "US": "https://www.eia.gov/petroleum/gasdiesel/",
@@ -3598,9 +3598,9 @@
   },
   "CA_ON": {
     "regular": 1.437,
-    "mid": 1.537,
-    "premium": 1.642,
-    "diesel": 1.48,
+    "mid": 1.536,
+    "premium": 1.641,
+    "diesel": 1.479,
     "label": "Ontario avg",
     "history": [
       {
