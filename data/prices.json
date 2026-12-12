@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-11",
+    "lastUpdated": "2026-12-12",
     "note": "Regional gas-price averages, refreshed daily by scripts/update-prices.mjs (manual or via GitHub Actions). Each entry stores headline prices in the country's native unit ($/gallon US for the US, $/litre everywhere else) plus a recent-history array used for the on-page chart.",
     "sources": {
       "US": "https://www.eia.gov/petroleum/gasdiesel/",
@@ -192,10 +192,10 @@
     ]
   },
   "CA": {
-    "regular": 1.495,
-    "mid": 1.643,
-    "premium": 1.752,
-    "diesel": 1.581,
+    "regular": 1.497,
+    "mid": 1.645,
+    "premium": 1.754,
+    "diesel": 1.583,
     "label": "Canada avg",
     "history": [
       {
@@ -613,15 +613,15 @@
       },
       {
         "date": "2026-12-15",
-        "regular": 1.495
+        "regular": 1.497
       }
     ]
   },
   "CA_AB": {
-    "regular": 1.22,
-    "mid": 1.307,
-    "premium": 1.407,
-    "diesel": 1.258,
+    "regular": 1.217,
+    "mid": 1.303,
+    "premium": 1.403,
+    "diesel": 1.254,
     "label": "Alberta avg",
     "history": [
       {
@@ -1039,15 +1039,15 @@
       },
       {
         "date": "2026-12-15",
-        "regular": 1.22
+        "regular": 1.217
       }
     ]
   },
   "CA_BC": {
-    "regular": 1.694,
-    "mid": 1.836,
-    "premium": 1.936,
-    "diesel": 1.74,
+    "regular": 1.698,
+    "mid": 1.84,
+    "premium": 1.941,
+    "diesel": 1.744,
     "label": "BC avg",
     "history": [
       {
@@ -1465,15 +1465,15 @@
       },
       {
         "date": "2026-12-15",
-        "regular": 1.694
+        "regular": 1.698
       }
     ]
   },
   "CA_MB": {
-    "regular": 1.423,
-    "mid": 1.57,
-    "premium": 1.682,
-    "diesel": 1.512,
+    "regular": 1.408,
+    "mid": 1.553,
+    "premium": 1.664,
+    "diesel": 1.496,
     "label": "Manitoba avg",
     "history": [
       {
@@ -1891,15 +1891,15 @@
       },
       {
         "date": "2026-12-15",
-        "regular": 1.423
+        "regular": 1.408
       }
     ]
   },
   "CA_NB": {
-    "regular": 1.509,
-    "mid": 1.662,
-    "premium": 1.774,
-    "diesel": 1.596,
+    "regular": 1.508,
+    "mid": 1.661,
+    "premium": 1.773,
+    "diesel": 1.595,
     "label": "New Brunswick avg",
     "history": [
       {
@@ -2317,15 +2317,15 @@
       },
       {
         "date": "2026-12-15",
-        "regular": 1.509
+        "regular": 1.508
       }
     ]
   },
   "CA_NL": {
-    "regular": 1.557,
-    "mid": 1.702,
-    "premium": 1.807,
-    "diesel": 1.637,
+    "regular": 1.562,
+    "mid": 1.707,
+    "premium": 1.813,
+    "diesel": 1.642,
     "label": "Newfoundland avg",
     "history": [
       {
@@ -2743,15 +2743,15 @@
       },
       {
         "date": "2026-12-15",
-        "regular": 1.557
+        "regular": 1.562
       }
     ]
   },
   "CA_NS": {
-    "regular": 1.54,
-    "mid": 1.687,
-    "premium": 1.8,
-    "diesel": 1.63,
+    "regular": 1.532,
+    "mid": 1.678,
+    "premium": 1.791,
+    "diesel": 1.622,
     "label": "Nova Scotia avg",
     "history": [
       {
@@ -3169,7 +3169,7 @@
       },
       {
         "date": "2026-12-15",
-        "regular": 1.54
+        "regular": 1.532
       }
     ]
   },
@@ -3607,10 +3607,10 @@
     "label": "Nunavut avg"
   },
   "CA_ON": {
-    "regular": 1.459,
-    "mid": 1.559,
-    "premium": 1.665,
-    "diesel": 1.501,
+    "regular": 1.465,
+    "mid": 1.565,
+    "premium": 1.672,
+    "diesel": 1.507,
     "label": "Ontario avg",
     "history": [
       {
@@ -4028,15 +4028,15 @@
       },
       {
         "date": "2026-12-15",
-        "regular": 1.459
+        "regular": 1.465
       }
     ]
   },
   "CA_PE": {
-    "regular": 1.517,
-    "mid": 1.661,
-    "premium": 1.769,
-    "diesel": 1.599,
+    "regular": 1.513,
+    "mid": 1.657,
+    "premium": 1.764,
+    "diesel": 1.595,
     "label": "PEI avg",
     "history": [
       {
@@ -4454,15 +4454,15 @@
       },
       {
         "date": "2026-12-15",
-        "regular": 1.517
+        "regular": 1.513
       }
     ]
   },
   "CA_QC": {
-    "regular": 1.557,
-    "mid": 1.656,
-    "premium": 1.76,
-    "diesel": 1.591,
+    "regular": 1.559,
+    "mid": 1.658,
+    "premium": 1.762,
+    "diesel": 1.593,
     "label": "Quebec avg",
     "history": [
       {
@@ -4880,15 +4880,15 @@
       },
       {
         "date": "2026-12-15",
-        "regular": 1.557
+        "regular": 1.559
       }
     ]
   },
   "CA_SK": {
-    "regular": 1.403,
-    "mid": 1.551,
-    "premium": 1.666,
-    "diesel": 1.491,
+    "regular": 1.39,
+    "mid": 1.537,
+    "premium": 1.651,
+    "diesel": 1.477,
     "label": "Saskatchewan avg",
     "history": [
       {
@@ -5306,7 +5306,7 @@
       },
       {
         "date": "2026-12-15",
-        "regular": 1.403
+        "regular": 1.39
       }
     ]
   },
