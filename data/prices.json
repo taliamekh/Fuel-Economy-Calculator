@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-12",
+    "lastUpdated": "2026-12-13",
     "note": "Regional gas-price averages, refreshed daily by scripts/update-prices.mjs (manual or via GitHub Actions). Each entry stores headline prices in the country's native unit ($/gallon US for the US, $/litre everywhere else) plus a recent-history array used for the on-page chart.",
     "sources": {
       "US": "https://www.eia.gov/petroleum/gasdiesel/",
@@ -619,9 +619,9 @@
   },
   "CA_AB": {
     "regular": 1.217,
-    "mid": 1.303,
-    "premium": 1.403,
-    "diesel": 1.254,
+    "mid": 1.302,
+    "premium": 1.402,
+    "diesel": 1.253,
     "label": "Alberta avg",
     "history": [
       {
@@ -4460,9 +4460,9 @@
   },
   "CA_QC": {
     "regular": 1.559,
-    "mid": 1.658,
-    "premium": 1.762,
-    "diesel": 1.593,
+    "mid": 1.657,
+    "premium": 1.761,
+    "diesel": 1.592,
     "label": "Quebec avg",
     "history": [
       {
