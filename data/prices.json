@@ -197,16 +197,12 @@
     ]
   },
   "CA": {
-    "regular": 1.48,
-    "mid": 1.626,
-    "premium": 1.734,
-    "diesel": 1.565,
+    "regular": 1.445,
+    "mid": 1.588,
+    "premium": 1.693,
+    "diesel": 1.528,
     "label": "Canada avg",
     "history": [
-      {
-        "date": "2024-12-31",
-        "regular": 1.545
-      },
       {
         "date": "2025-01-07",
         "regular": 1.576
@@ -619,20 +615,20 @@
       {
         "date": "2026-12-15",
         "regular": 1.48
+      },
+      {
+        "date": "2026-12-22",
+        "regular": 1.445
       }
     ]
   },
   "CA_AB": {
-    "regular": 1.175,
-    "mid": 1.255,
-    "premium": 1.352,
-    "diesel": 1.208,
+    "regular": 1.086,
+    "mid": 1.16,
+    "premium": 1.25,
+    "diesel": 1.117,
     "label": "Alberta avg",
     "history": [
-      {
-        "date": "2024-12-31",
-        "regular": 1.428
-      },
       {
         "date": "2025-01-07",
         "regular": 1.44
@@ -1045,20 +1041,20 @@
       {
         "date": "2026-12-15",
         "regular": 1.175
+      },
+      {
+        "date": "2026-12-22",
+        "regular": 1.086
       }
     ]
   },
   "CA_BC": {
-    "regular": 1.677,
-    "mid": 1.817,
-    "premium": 1.917,
-    "diesel": 1.723,
+    "regular": 1.653,
+    "mid": 1.791,
+    "premium": 1.89,
+    "diesel": 1.698,
     "label": "BC avg",
     "history": [
-      {
-        "date": "2024-12-31",
-        "regular": 1.758
-      },
       {
         "date": "2025-01-07",
         "regular": 1.787
@@ -1471,20 +1467,20 @@
       {
         "date": "2026-12-15",
         "regular": 1.677
+      },
+      {
+        "date": "2026-12-22",
+        "regular": 1.653
       }
     ]
   },
   "CA_MB": {
-    "regular": 1.381,
-    "mid": 1.523,
-    "premium": 1.632,
-    "diesel": 1.467,
+    "regular": 1.321,
+    "mid": 1.457,
+    "premium": 1.561,
+    "diesel": 1.403,
     "label": "Manitoba avg",
     "history": [
-      {
-        "date": "2024-12-31",
-        "regular": 1.317
-      },
       {
         "date": "2025-01-07",
         "regular": 1.447
@@ -1897,20 +1893,20 @@
       {
         "date": "2026-12-15",
         "regular": 1.381
+      },
+      {
+        "date": "2026-12-22",
+        "regular": 1.321
       }
     ]
   },
   "CA_NB": {
-    "regular": 1.51,
-    "mid": 1.663,
-    "premium": 1.775,
-    "diesel": 1.597,
+    "regular": 1.506,
+    "mid": 1.659,
+    "premium": 1.77,
+    "diesel": 1.593,
     "label": "New Brunswick avg",
     "history": [
-      {
-        "date": "2024-12-31",
-        "regular": 1.552
-      },
       {
         "date": "2025-01-07",
         "regular": 1.558
@@ -2323,20 +2319,20 @@
       {
         "date": "2026-12-15",
         "regular": 1.51
+      },
+      {
+        "date": "2026-12-22",
+        "regular": 1.506
       }
     ]
   },
   "CA_NL": {
-    "regular": 1.556,
-    "mid": 1.7,
-    "premium": 1.806,
-    "diesel": 1.635,
+    "regular": 1.517,
+    "mid": 1.657,
+    "premium": 1.761,
+    "diesel": 1.594,
     "label": "Newfoundland avg",
     "history": [
-      {
-        "date": "2024-12-31",
-        "regular": 1.649
-      },
       {
         "date": "2025-01-07",
         "regular": 1.655
@@ -2749,20 +2745,20 @@
       {
         "date": "2026-12-15",
         "regular": 1.556
+      },
+      {
+        "date": "2026-12-22",
+        "regular": 1.517
       }
     ]
   },
   "CA_NS": {
-    "regular": 1.526,
-    "mid": 1.672,
-    "premium": 1.783,
-    "diesel": 1.616,
+    "regular": 1.517,
+    "mid": 1.662,
+    "premium": 1.772,
+    "diesel": 1.606,
     "label": "Nova Scotia avg",
     "history": [
-      {
-        "date": "2024-12-31",
-        "regular": 1.544
-      },
       {
         "date": "2025-01-07",
         "regular": 1.575
@@ -3175,20 +3171,20 @@
       {
         "date": "2026-12-15",
         "regular": 1.526
+      },
+      {
+        "date": "2026-12-22",
+        "regular": 1.517
       }
     ]
   },
   "CA_NT": {
-    "regular": 1.566,
-    "mid": 1.701,
-    "premium": 1.8,
-    "diesel": 1.642,
+    "regular": 1.699,
+    "mid": 1.845,
+    "premium": 1.953,
+    "diesel": 1.781,
     "label": "NWT avg",
     "history": [
-      {
-        "date": "2024-12-31",
-        "regular": 1.622
-      },
       {
         "date": "2025-01-07",
         "regular": 1.629
@@ -3601,6 +3597,10 @@
       {
         "date": "2026-12-15",
         "regular": 1.566
+      },
+      {
+        "date": "2026-12-22",
+        "regular": 1.699
       }
     ]
   },
@@ -3612,16 +3612,12 @@
     "label": "Nunavut avg"
   },
   "CA_ON": {
-    "regular": 1.448,
-    "mid": 1.546,
-    "premium": 1.652,
-    "diesel": 1.489,
+    "regular": 1.414,
+    "mid": 1.51,
+    "premium": 1.613,
+    "diesel": 1.454,
     "label": "Ontario avg",
     "history": [
-      {
-        "date": "2024-12-31",
-        "regular": 1.514
-      },
       {
         "date": "2025-01-07",
         "regular": 1.548
@@ -4034,20 +4030,20 @@
       {
         "date": "2026-12-15",
         "regular": 1.448
+      },
+      {
+        "date": "2026-12-22",
+        "regular": 1.414
       }
     ]
   },
   "CA_PE": {
-    "regular": 1.51,
-    "mid": 1.654,
-    "premium": 1.761,
-    "diesel": 1.592,
+    "regular": 1.505,
+    "mid": 1.649,
+    "premium": 1.755,
+    "diesel": 1.587,
     "label": "PEI avg",
     "history": [
-      {
-        "date": "2024-12-31",
-        "regular": 1.632
-      },
       {
         "date": "2025-01-07",
         "regular": 1.639
@@ -4460,20 +4456,20 @@
       {
         "date": "2026-12-15",
         "regular": 1.51
+      },
+      {
+        "date": "2026-12-22",
+        "regular": 1.505
       }
     ]
   },
   "CA_QC": {
-    "regular": 1.554,
-    "mid": 1.649,
-    "premium": 1.753,
-    "diesel": 1.584,
+    "regular": 1.556,
+    "mid": 1.651,
+    "premium": 1.755,
+    "diesel": 1.586,
     "label": "Quebec avg",
     "history": [
-      {
-        "date": "2024-12-31",
-        "regular": 1.578
-      },
       {
         "date": "2025-01-07",
         "regular": 1.589
@@ -4886,20 +4882,20 @@
       {
         "date": "2026-12-15",
         "regular": 1.554
+      },
+      {
+        "date": "2026-12-22",
+        "regular": 1.556
       }
     ]
   },
   "CA_SK": {
-    "regular": 1.37,
-    "mid": 1.515,
-    "premium": 1.627,
-    "diesel": 1.456,
+    "regular": 1.334,
+    "mid": 1.475,
+    "premium": 1.584,
+    "diesel": 1.418,
     "label": "Saskatchewan avg",
     "history": [
-      {
-        "date": "2024-12-31",
-        "regular": 1.467
-      },
       {
         "date": "2025-01-07",
         "regular": 1.467
@@ -5312,6 +5308,10 @@
       {
         "date": "2026-12-15",
         "regular": 1.37
+      },
+      {
+        "date": "2026-12-22",
+        "regular": 1.334
       }
     ]
   },
@@ -5322,10 +5322,6 @@
     "diesel": 1.839,
     "label": "Yukon avg",
     "history": [
-      {
-        "date": "2024-12-31",
-        "regular": 1.799
-      },
       {
         "date": "2025-01-07",
         "regular": 1.799
@@ -5737,6 +5733,10 @@
       },
       {
         "date": "2026-12-15",
+        "regular": 1.749
+      },
+      {
+        "date": "2026-12-22",
         "regular": 1.749
       }
     ]
