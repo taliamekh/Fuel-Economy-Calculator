@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-21",
+    "lastUpdated": "2026-12-22",
     "note": "Regional gas-price averages, refreshed daily by scripts/update-prices.mjs (manual or via GitHub Actions). Each entry stores headline prices in the country's native unit ($/gallon US for the US, $/litre everywhere else) plus a recent-history array used for the on-page chart.",
     "sources": {
       "US": "https://www.eia.gov/petroleum/gasdiesel/",
@@ -8,10 +8,10 @@
     }
   },
   "US": {
-    "regular": 3.393,
-    "mid": 3.701,
-    "premium": 3.963,
-    "diesel": 5.015,
+    "regular": 3.324,
+    "mid": 3.626,
+    "premium": 3.882,
+    "diesel": 4.786,
     "label": "US national avg",
     "history": [
       {
@@ -193,6 +193,11 @@
         "date": "2026-12-14",
         "regular": 3.393,
         "diesel": 5.015
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 3.324,
+        "diesel": 4.786
       }
     ]
   },
@@ -5925,10 +5930,10 @@
   },
   "US_PADD1": {
     "label": "US East Coast avg",
-    "regular": 3.346,
-    "mid": 3.645,
-    "premium": 3.911,
-    "diesel": 5.155,
+    "regular": 3.281,
+    "mid": 3.574,
+    "premium": 3.835,
+    "diesel": 4.955,
     "history": [
       {
         "date": "2026-04-13",
@@ -6109,15 +6114,20 @@
         "date": "2026-12-14",
         "regular": 3.346,
         "diesel": 5.155
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 3.281,
+        "diesel": 4.955
       }
     ]
   },
   "US_PADD1A": {
     "label": "US New England avg",
-    "regular": 3.411,
-    "mid": 3.716,
-    "premium": 3.988,
-    "diesel": 5.636,
+    "regular": 3.326,
+    "mid": 3.623,
+    "premium": 3.889,
+    "diesel": 5.404,
     "history": [
       {
         "date": "2026-04-13",
@@ -6298,15 +6308,20 @@
         "date": "2026-12-14",
         "regular": 3.411,
         "diesel": 5.636
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 3.326,
+        "diesel": 5.404
       }
     ]
   },
   "US_PADD1B": {
     "label": "US Central Atlantic avg",
-    "regular": 3.603,
-    "mid": 3.928,
-    "premium": 4.21,
-    "diesel": 5.675,
+    "regular": 3.518,
+    "mid": 3.835,
+    "premium": 4.111,
+    "diesel": 5.469,
     "history": [
       {
         "date": "2026-04-13",
@@ -6487,15 +6502,20 @@
         "date": "2026-12-14",
         "regular": 3.603,
         "diesel": 5.675
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 3.518,
+        "diesel": 5.469
       }
     ]
   },
   "US_PADD1C": {
     "label": "US Lower Atlantic avg",
-    "regular": 3.172,
-    "mid": 3.457,
-    "premium": 3.708,
-    "diesel": 4.913,
+    "regular": 3.124,
+    "mid": 3.405,
+    "premium": 3.652,
+    "diesel": 4.718,
     "history": [
       {
         "date": "2026-04-13",
@@ -6676,15 +6696,20 @@
         "date": "2026-12-14",
         "regular": 3.172,
         "diesel": 4.913
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 3.124,
+        "diesel": 4.718
       }
     ]
   },
   "US_PADD2": {
     "label": "US Midwest avg",
-    "regular": 3.13,
-    "mid": 3.413,
-    "premium": 3.657,
-    "diesel": 4.828,
+    "regular": 3.028,
+    "mid": 3.302,
+    "premium": 3.538,
+    "diesel": 4.603,
     "history": [
       {
         "date": "2026-04-13",
@@ -6865,15 +6890,20 @@
         "date": "2026-12-14",
         "regular": 3.13,
         "diesel": 4.828
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 3.028,
+        "diesel": 4.603
       }
     ]
   },
   "US_PADD3": {
     "label": "US Gulf Coast avg",
-    "regular": 2.944,
-    "mid": 3.21,
-    "premium": 3.442,
-    "diesel": 4.713,
+    "regular": 2.92,
+    "mid": 3.184,
+    "premium": 3.414,
+    "diesel": 4.438,
     "history": [
       {
         "date": "2026-04-13",
@@ -7054,15 +7084,20 @@
         "date": "2026-12-14",
         "regular": 2.944,
         "diesel": 4.713
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 2.92,
+        "diesel": 4.438
       }
     ]
   },
   "US_PADD4": {
     "label": "US Rockies avg",
-    "regular": 3.098,
-    "mid": 3.377,
-    "premium": 3.618,
-    "diesel": 4.892,
+    "regular": 2.975,
+    "mid": 3.243,
+    "premium": 3.474,
+    "diesel": 4.695,
     "history": [
       {
         "date": "2026-04-13",
@@ -7243,15 +7278,20 @@
         "date": "2026-12-14",
         "regular": 3.098,
         "diesel": 4.892
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 2.975,
+        "diesel": 4.695
       }
     ]
   },
   "US_PADD5": {
     "label": "US West Coast avg",
-    "regular": 4.511,
-    "mid": 4.916,
-    "premium": 5.271,
-    "diesel": 5.894,
+    "regular": 4.439,
+    "mid": 4.838,
+    "premium": 5.187,
+    "diesel": 5.68,
     "history": [
       {
         "date": "2026-04-13",
@@ -7432,15 +7472,20 @@
         "date": "2026-12-14",
         "regular": 4.511,
         "diesel": 5.894
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 4.439,
+        "diesel": 5.68
       }
     ]
   },
   "US_CA": {
     "label": "California avg",
-    "regular": 5.051,
-    "mid": 5.505,
-    "premium": 5.902,
-    "diesel": 6.522,
+    "regular": 4.988,
+    "mid": 5.436,
+    "premium": 5.828,
+    "diesel": 6.293,
     "history": [
       {
         "date": "2026-04-13",
@@ -7621,15 +7666,20 @@
         "date": "2026-12-14",
         "regular": 5.051,
         "diesel": 6.522
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 4.988,
+        "diesel": 6.293
       }
     ]
   },
   "US_CO": {
     "label": "Colorado avg",
-    "regular": 2.988,
-    "mid": 3.257,
-    "premium": 3.493,
-    "diesel": 3.918,
+    "regular": 2.861,
+    "mid": 3.119,
+    "premium": 3.345,
+    "diesel": 3.751,
     "history": [
       {
         "date": "2026-04-13",
@@ -7775,15 +7825,19 @@
       {
         "date": "2026-12-14",
         "regular": 2.988
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 2.861
       }
     ]
   },
   "US_FL": {
     "label": "Florida avg",
-    "regular": 3.261,
-    "mid": 3.557,
-    "premium": 3.811,
-    "diesel": 4.467,
+    "regular": 3.227,
+    "mid": 3.52,
+    "premium": 3.771,
+    "diesel": 4.42,
     "history": [
       {
         "date": "2026-04-13",
@@ -7929,15 +7983,19 @@
       {
         "date": "2026-12-14",
         "regular": 3.261
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 3.227
       }
     ]
   },
   "US_MA": {
     "label": "Massachusetts avg",
-    "regular": 3.354,
-    "mid": 3.657,
-    "premium": 3.921,
-    "diesel": 4.788,
+    "regular": 3.269,
+    "mid": 3.564,
+    "premium": 3.822,
+    "diesel": 4.667,
     "history": [
       {
         "date": "2026-04-13",
@@ -8083,15 +8141,19 @@
       {
         "date": "2026-12-14",
         "regular": 3.354
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 3.269
       }
     ]
   },
   "US_MN": {
     "label": "Minnesota avg",
-    "regular": 3.076,
-    "mid": 3.354,
-    "premium": 3.595,
-    "diesel": 4.065,
+    "regular": 2.978,
+    "mid": 3.247,
+    "premium": 3.48,
+    "diesel": 3.935,
     "history": [
       {
         "date": "2026-04-13",
@@ -8237,15 +8299,19 @@
       {
         "date": "2026-12-14",
         "regular": 3.076
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 2.978
       }
     ]
   },
   "US_NY": {
     "label": "New York avg",
-    "regular": 3.601,
-    "mid": 3.923,
-    "premium": 4.208,
-    "diesel": 5.094,
+    "regular": 3.521,
+    "mid": 3.836,
+    "premium": 4.115,
+    "diesel": 4.981,
     "history": [
       {
         "date": "2026-04-13",
@@ -8391,15 +8457,19 @@
       {
         "date": "2026-12-14",
         "regular": 3.601
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 3.521
       }
     ]
   },
   "US_OH": {
     "label": "Ohio avg",
-    "regular": 2.831,
-    "mid": 3.085,
-    "premium": 3.309,
-    "diesel": 3.739,
+    "regular": 2.622,
+    "mid": 2.857,
+    "premium": 3.065,
+    "diesel": 3.463,
     "history": [
       {
         "date": "2026-04-13",
@@ -8545,15 +8615,19 @@
       {
         "date": "2026-12-14",
         "regular": 2.831
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 2.622
       }
     ]
   },
   "US_TX": {
     "label": "Texas avg",
-    "regular": 2.886,
-    "mid": 3.147,
-    "premium": 3.375,
-    "diesel": 3.938,
+    "regular": 2.887,
+    "mid": 3.148,
+    "premium": 3.376,
+    "diesel": 3.939,
     "history": [
       {
         "date": "2026-04-13",
@@ -8699,15 +8773,19 @@
       {
         "date": "2026-12-14",
         "regular": 2.886
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 2.887
       }
     ]
   },
   "US_WA": {
     "label": "Washington avg",
-    "regular": 4.136,
-    "mid": 4.508,
-    "premium": 4.833,
-    "diesel": 4.99,
+    "regular": 4.06,
+    "mid": 4.425,
+    "premium": 4.744,
+    "diesel": 4.898,
     "history": [
       {
         "date": "2026-04-13",
@@ -8853,6 +8931,10 @@
       {
         "date": "2026-12-14",
         "regular": 4.136
+      },
+      {
+        "date": "2026-12-21",
+        "regular": 4.06
       }
     ]
   }
